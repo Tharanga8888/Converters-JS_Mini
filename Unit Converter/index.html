@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unit Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Unit Converter</h1>
+
+    <input type="number" id="inputValue" placeholder="Enter value" />
+
+    <select id="conversionType">
+      <option value="length">Length (km / mi)</option>
+      <option value="weight">Weight (lbs / kg)</option>
+      <option value="volume">Volume (liters / gallons)</option>
+    </select>
+
+    <select id="unitFrom">
+    </select>
+
+    <select id="unitTo">
+    </select>
+
+    <button onclick="convert()">Convert</button>
+
+    <p id="result"></p>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
